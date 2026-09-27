@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Woojin Jung | Computational Materials Researcher</title>
-  <meta name="description" content="Personal academic homepage of Woojin Jung, computational materials researcher focusing on phase-field modeling for nuclear fuel microstructure simulation." />
+  <meta name="description" content="Personal academic homepage of Woojin Jung. Phase-field modeling of nuclear fuel microstructures and density functional theory (DFT) studies of helium trapping in Ni-based materials using Quantum ESPRESSO." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=20260927" />
 </head>
 <body>
 <header class="hero">
@@ -17,14 +17,15 @@
       <p class="eyebrow">Academic CV Website</p>
       <h1>Woojin Jung</h1>
       <p class="lead">
-        Computational materials researcher focusing on <strong>phase-field</strong> methods
-        for <strong>nuclear fuel microstructure</strong> simulation.
+        Computational materials researcher using <strong>phase-field modeling</strong> and
+        <strong>density functional theory (DFT)</strong> to study <strong>nuclear materials</strong>,
+        from microstructure evolution to helium trapping.
       </p>
       <div class="button-row">
         <a class="button primary" href="mailto:i0323000@khu.ac.kr">Email</a>
         <a class="button" href="tel:+821073306205">Call</a>
         <a class="button" href="#publications">Publications</a>
-        <a class="button" href="resume.pdf">Download CV</a>
+        <a class="button" href="resume.pdf?v=20260927" download="Woojin_Jung_CV.pdf">Download CV</a>
       </div>
       <ul class="quick-facts">
         <li><span>Email</span><a href="mailto:i0323000@khu.ac.kr">i0323000@khu.ac.kr</a></li>
@@ -58,10 +59,13 @@
       </div>
       <div class="card prose">
         <p>
-          I study mesoscale microstructure evolution in metallic and dispersion nuclear fuels,
-          with an emphasis on diffusion-driven phenomena, constituent redistribution,
-          and grain growth inhibition. My work combines <strong>phase-field modeling</strong>,
-          the <strong>MOOSE framework</strong>, and research-oriented numerical implementation in
+          I study mesoscale microstructure evolution in nuclear fuels and atomic-scale defect
+          energetics in Ni-based materials. My completed work covers constituent redistribution
+          in U–Zr metallic fuels and grain growth with second-phase-particle pinning in U–7Mo fuels.
+          My ongoing research investigates helium trapping in <strong>γ″-Ni<sub>3</sub>Nb</strong>
+          precipitates and <strong>γ-Ni/γ″ interfaces</strong>. I use <strong>phase-field modeling</strong>
+          with the <strong>MOOSE framework</strong> and <strong>DFT</strong> with
+          <strong>Quantum ESPRESSO</strong>, supported by research-oriented programming in
           <strong>Fortran 90</strong> and <strong>Python</strong>.
         </p>
       </div>
@@ -70,7 +74,7 @@
     <section id="experience" class="section">
       <div class="section-title">
         <p>Professional Experience</p>
-        <h2>Current appointment</h2>
+        <h2>Research internship</h2>
       </div>
 
       <article class="card timeline-item">
@@ -90,26 +94,41 @@
         <h2>Selected projects</h2>
       </div>
 
-      <article class="card timeline-item">
+      <h3 class="subsection-title">Ongoing research</h3>
+      <article class="card timeline-item" id="research-he-trapping">
         <div class="timeline-header">
-          <h3>U–10Zr Metallic Nuclear Fuel — Constituent Redistribution</h3>
-          <span>Completed · 2025</span>
+          <h4>Ni/γ″-Ni<sub>3</sub>Nb — Helium Trapping</h4>
+          <span class="status-badge status-ongoing">Ongoing</span>
+        </div>
+        <ul>
+          <li>Using <strong>density functional theory (DFT)</strong> with <strong>Quantum ESPRESSO</strong> to assess helium trapping in γ″-Ni<sub>3</sub>Nb precipitates and γ-Ni/γ″ interfaces.</li>
+          <li>Comparing interstitial He, vacancies, and He–vacancy complexes in bulk γ-Ni, bulk γ″-Ni<sub>3</sub>Nb, and interface environments to evaluate site-dependent defect and trapping energetics.</li>
+        </ul>
+      </article>
+
+      <h3 class="subsection-title">Completed research</h3>
+      <article class="card timeline-item" id="research-umo">
+        <div class="timeline-header">
+          <h4>U–7Mo Research Reactor Fuel — Grain Growth with Zener Pinning</h4>
+          <span class="status-badge status-completed">Completed</span>
+        </div>
+        <ul>
+          <li>Investigated grain growth and second-phase-particle pinning in U–7Mo fuel using <strong>two- and three-dimensional phase-field modeling</strong>.</li>
+          <li>Evaluated the effects of the <strong>initial bimodal grain size distribution</strong> and particle <strong>size</strong> and <strong>volume fraction</strong> on grain-growth kinetics and stagnation.</li>
+        </ul>
+        <p class="project-note"><strong>Manuscript status:</strong> Under review at <em>Nuclear Materials and Energy</em>.</p>
+        <a class="text-link" href="#publication-umo">View manuscript details →</a>
+      </article>
+
+      <article class="card timeline-item" id="research-uzr">
+        <div class="timeline-header">
+          <h4>U–10Zr Metallic Nuclear Fuel — Constituent Redistribution</h4>
+          <span class="status-badge status-completed">Completed · 2025</span>
         </div>
         <ul>
           <li>Developed a <strong>MOOSE</strong>-based phase-field model to simulate U–Zr constituent redistribution incorporating porosity and sodium infiltration.</li>
           <li>Aligned simulations with experimental trends and authored a peer-reviewed article.</li>
           <li>Conducted in collaboration with <strong>KAERI</strong> (Korea Atomic Energy Research Institute).</li>
-        </ul>
-      </article>
-
-      <article class="card timeline-item">
-        <div class="timeline-header">
-          <h3>U–7Mo Research Reactor Fuel — Grain Growth with Zener Pinning</h3>
-          <span>Ongoing</span>
-        </div>
-        <ul>
-          <li>Investigating precipitate-induced grain growth inhibition during coating processes via <strong>phase-field</strong> modeling.</li>
-          <li>Performing parametric studies in precipitate <strong>volume fraction</strong> and <strong>radius</strong> to evaluate <strong>Zener pinning</strong> effects on growth kinetics.</li>
         </ul>
       </article>
     </section>
@@ -176,17 +195,36 @@
 
     <section id="publications" class="section">
       <div class="section-title">
-        <p>Publications</p>
-        <h2>Peer-reviewed work</h2>
+        <p>Publications &amp; Manuscripts</p>
+        <h2>Published and under-review work</h2>
       </div>
-      <article class="card publication">
-        <p class="meta">Annals of Nuclear Energy · 224 (2025) 111679</p>
-        <h3>
+
+      <h3 class="subsection-title">Under review</h3>
+      <article class="card publication" id="publication-umo">
+        <div class="publication-meta">
+          <p class="meta">Nuclear Materials and Energy</p>
+          <span class="status-badge status-review">Under review</span>
+        </div>
+        <h4>
+          Three-dimensional phase-field study of grain growth in U–7Mo nuclear fuel:
+          Effects of initial bimodal grain size distribution and second-phase particles
+        </h4>
+        <p>Woojin Jung, Bohyun Yoon, Kunok Chang</p>
+        <p class="publication-note">Research completed; manuscript under review.</p>
+      </article>
+
+      <h3 class="subsection-title">Published</h3>
+      <article class="card publication" id="publication-uzr">
+        <div class="publication-meta">
+          <p class="meta">Annals of Nuclear Energy · 224 (2025) 111679</p>
+          <span class="status-badge status-completed">Published</span>
+        </div>
+        <h4>
           Investigating constituent redistribution in U–Zr metallic fuels:
           A phase-field approach incorporating porosity and sodium infiltration
-        </h3>
+        </h4>
         <p>Woojin Jung, Ju-Seong Kim, Kunok Chang</p>
-        <a class="text-link" href="https://doi.org/10.1016/j.anucene.2025.111679" target="_blank" rel="noreferrer">
+        <a class="text-link" href="https://doi.org/10.1016/j.anucene.2025.111679" target="_blank" rel="noopener noreferrer">
           DOI: 10.1016/j.anucene.2025.111679
         </a>
       </article>
@@ -197,18 +235,22 @@
         <p>Skills</p>
         <h2>Research tools</h2>
       </div>
-      <div class="grid three-col">
+      <div class="grid two-col">
         <article class="card">
           <h3>Programming</h3>
           <p>Fortran 90, Python</p>
         </article>
         <article class="card">
-          <h3>Frameworks</h3>
+          <h3>Phase-field Modeling</h3>
           <p>MOOSE framework</p>
         </article>
         <article class="card">
+          <h3>First-principles Calculations</h3>
+          <p><strong>DFT (Quantum ESPRESSO)</strong></p>
+        </article>
+        <article class="card">
           <h3>Focus Areas</h3>
-          <p>Phase-field modeling, microstructure simulation, diffusion-driven phenomena</p>
+          <p>Nuclear fuel microstructures, diffusion-driven phenomena, defect energetics, helium trapping</p>
         </article>
       </div>
     </section>
@@ -217,7 +259,7 @@
   <footer class="footer">
     <div class="container footer-inner">
       <p>© 2026 Woojin Jung</p>
-      <p>Last updated: March 2026</p>
+      <p>Last updated: September 27, 2026</p>
     </div>
   </footer>
 </body>
