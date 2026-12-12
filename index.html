@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Woojin Jung | Computational Materials Researcher</title>
-  <meta name="description" content="Personal academic homepage of Woojin Jung. Phase-field modeling of nuclear fuel microstructures and density functional theory (DFT) studies of helium trapping in Ni-based materials using Quantum ESPRESSO." />
+  <meta name="description" content="Woojin Jung studies grain contacts and coarsening, microstructure evolution in nuclear fuels, and helium trapping in nickel alloys using phase-field modeling and density functional theory." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -61,11 +61,11 @@
       </div>
       <div class="card prose">
         <p>
-          I study mesoscale microstructure evolution in nuclear fuels and atomic-scale defect
-          energetics in Ni-based materials. My completed work covers constituent redistribution
-          in U–Zr metallic fuels and grain growth with second-phase-particle pinning in U–7Mo fuels.
-          My ongoing research investigates helium trapping in <strong>γ″-Ni<sub>3</sub>Nb</strong>
-          precipitates and <strong>γ-Ni/γ″ interfaces</strong>. I use <strong>phase-field modeling</strong>
+          I study how <a href="#research-grain-contacts"><strong>contacts between neighboring grains</strong></a>
+          affect the rate of coarsening in polycrystals. I also investigate helium trapping in
+          <strong>γ″-Ni<sub>3</sub>Nb</strong> precipitates and at <strong>γ-Ni/γ″ interfaces</strong>.
+          My earlier work examined constituent redistribution in U–Zr metallic fuels and the effects
+          of second-phase particles on grain growth in U–7Mo fuels. I use <strong>phase-field modeling</strong>
           with the <strong>MOOSE framework</strong> and <strong>DFT</strong> with
           <strong>Quantum ESPRESSO</strong>, supported by research-oriented programming in
           <strong>Fortran 90</strong> and <strong>Python</strong>.
@@ -97,6 +97,17 @@
       </div>
 
       <h3 class="subsection-title">Ongoing research</h3>
+      <article class="card timeline-item" id="research-grain-contacts">
+        <div class="timeline-header">
+          <h4>Instantaneous coarsening rates from grain contacts during initially bimodal grain growth</h4>
+          <span class="status-badge status-ongoing">Ongoing</span>
+        </div>
+        <ul>
+          <li>Using <strong>3D phase-field simulations</strong> to compare random and clustered arrangements of large grains while keeping the initial grain size distributions closely matched.</li>
+          <li>Testing whether a <strong>dimensionless indicator <i>B</i></strong> can estimate the instantaneous coarsening rate from a single 3D snapshot. It weights the squared difference between neighboring grains’ inverse radii by their shared boundary area.</li>
+        </ul>
+      </article>
+
       <article class="card timeline-item" id="research-he-trapping">
         <div class="timeline-header">
           <h4>Ni/γ″-Ni<sub>3</sub>Nb — Helium Trapping</h4>
@@ -164,9 +175,14 @@
       </div>
       <div class="card">
         <ul>
+          <li id="award-sk-innovation">
+            <strong>Excellence Award (team)</strong> — Energy Industry–Academia Collaboration Project Competition
+            <br><small>Presented by the Director of the SK Innovation Institute of Environmental Science &amp; Technology
+            on <time datetime="2025-12-15">December 15, 2025</time>.</small>
+          </li>
           <li><strong>Presidential Science Scholarship recipient</strong> — Republic of Korea, 2025</li>
-          <li><strong>MOTIE Minister’s Award</strong> — National High-Level Radioactive Waste Competition, 2023</li>
           <li><strong>NRF M.S. Fellowship</strong> — National Research Foundation of Korea (NRF), 2025</li>
+          <li><strong>MOTIE Minister’s Award</strong> — National High-Level Radioactive Waste Competition, 2023</li>
         </ul>
       </div>
     </section>
