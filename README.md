@@ -2,7 +2,7 @@
 
 ## Conference presentations · 2026-12-12
 
-[Talks & posters](presentations/) lists two talks and three posters in reverse chronological order. Each entry links to the corresponding conference program. The author order follows the presentation itself.
+[Talks & posters](presentations/) lists three talks and three posters in reverse chronological order. Each entry links to the corresponding conference program. The author order follows the presentation itself.
 
 To add a presentation, put the public PDF in `presentations/files/` and a small preview in `presentations/previews/`. Add the article in `presentations/index.html`, update the filter counts and year range, then link to its ID from the homepage. Keep the editable decks and speaker notes out of the repository.
 
