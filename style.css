@@ -341,16 +341,12 @@ ul {
 }
 
 .status-completed,
-.timeline-header .status-completed {
+.timeline-header .status-completed,
+.status-accepted,
+.timeline-header .status-accepted {
   color: #276047;
   background: #eff7f2;
   border-color: #d4e6db;
-}
-
-.status-review {
-  color: #805018;
-  background: #fff7e8;
-  border-color: #efdfbc;
 }
 
 .publication-meta {
@@ -371,12 +367,6 @@ ul {
   margin: 1rem 0 0;
   padding-top: 0.85rem;
   border-top: 1px solid var(--line);
-}
-
-.card .publication-note {
-  margin-bottom: 0;
-  color: var(--muted);
-  font-size: 0.92rem;
 }
 
 .quick-facts li {
