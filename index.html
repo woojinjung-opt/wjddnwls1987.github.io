@@ -1,452 +1,79 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Woojin Jung | Computational Materials Researcher</title>
-  <meta name="description" content="Woojin Jung studies grain contacts and coarsening, microstructure evolution in nuclear fuels, and helium trapping in nickel alloys using phase-field modeling and density functional theory." />
+  <meta name="description" content="Woojin Jung studies grain growth, nuclear fuel microstructures and helium trapping in nickel alloys at Kyung Hee University.">
+  <link rel="icon" href="images/grains.svg" type="image/svg+xml">
+  <script src="legacy.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261213-2" />
-  <script src="beyond.js?v=20261213-2" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261213-5">
+  <script src="navigation.js" defer></script>
 </head>
-<body>
-<header class="hero">
-  <div class="container hero-layout">
-    <div class="hero-text">
-      <p class="eyebrow">Academic CV Website</p>
-      <h1>Woojin Jung</h1>
-      <p class="lead">
-        Computational materials researcher using <strong>phase-field modeling</strong> and
-        <strong>density functional theory (DFT)</strong> to study <strong>nuclear materials</strong>,
-        from microstructure evolution to helium trapping.
-      </p>
-      <div class="button-row">
-        <a class="button primary" href="mailto:i0323000@khu.ac.kr">Email</a>
-        <a class="button" href="tel:+821073306205">Call</a>
-        <a class="button" href="https://www.linkedin.com/in/woojin-jung-32b7953b6/" target="_blank" rel="me noopener noreferrer">LinkedIn</a>
-        <a class="button" href="#publications">Publications</a>
-        <a class="button" href="presentations/">Presentations</a>
-        <a class="button" href="resume.pdf?v=20261213-4" download="Woojin_Jung_CV.pdf">Download CV</a>
-      </div>
-      <ul class="quick-facts">
-        <li><span>Email</span><a href="mailto:i0323000@khu.ac.kr">i0323000@khu.ac.kr</a></li>
-        <li><span>Phone</span><a href="tel:+821073306205">+82-10-7330-6205</a></li>
-        <li><span>Affiliation</span>Kyung Hee University</li>
-      </ul>
+<body id="top" class="page-home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="./" aria-label="Woojin Jung home">
+        <img src="images/grains.svg" alt="" width="34" height="36">
+        Woojin Jung
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg> Menu</button>
+      <nav id="main-nav" aria-label="Main">
+        <a href="./" aria-current="page">Home</a>
+        <a href="research/">Research</a>
+        <a href="publications/">Publications</a>
+        <a href="presentations/">Presentations</a>
+        <a href="cv/">CV</a>
+        <a href="beyond/">Beyond Research</a>
+      </nav>
     </div>
-
-    <div class="hero-image">
-      <img src="images/profile.jpg" alt="Portrait of Woojin Jung" class="profile-photo" />
-    </div>
-  </div>
-</header>
-
-  <main class="container">
-    <nav class="section-nav" aria-label="Section navigation">
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#research">Research</a>
-      <a href="#education">Education</a>
-      <a href="#awards">Awards</a>
-      <a href="#conferences">Conferences</a>
-      <a href="presentations/">Presentations</a>
-      <a href="#publications">Publications</a>
-      <a href="#skills">Skills</a>
-      <a href="#beyond-research">Beyond Research</a>
-    </nav>
-
-    <section id="about" class="section">
-      <div class="section-title">
-        <p>About</p>
-        <h2>Research summary</h2>
-      </div>
-      <div class="card prose">
-        <p>
-          I study how <a href="#research-grain-contacts"><strong>contacts between neighboring grains</strong></a>
-          affect the rate of coarsening in polycrystals. I also investigate helium trapping in
-          <strong>γ″-Ni<sub>3</sub>Nb</strong> precipitates and at <strong>γ-Ni/γ″ interfaces</strong>.
-          My earlier work examined constituent redistribution in U–Zr metallic fuels and the effects
-          of second-phase particles on grain growth in U–7Mo fuels. I use <strong>phase-field modeling</strong>
-          with the <strong>MOOSE framework</strong> and <strong>DFT</strong> with
-          <strong>Quantum ESPRESSO</strong>, supported by research-oriented programming in
-          <strong>Fortran 90</strong> and <strong>Python</strong>.
-        </p>
-      </div>
-    </section>
-
-    <section id="experience" class="section">
-      <div class="section-title">
-        <p>Professional Experience</p>
-        <h2>Research internship</h2>
-      </div>
-
-      <article class="card timeline-item">
-        <div class="timeline-header">
-          <h3>IAEA — NPTDS FR Team Intern</h3>
-          <span>Feb 2026 – Jul 2026</span>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="profile" id="about" aria-labelledby="name">
+      <div class="wrap profile-layout">
+        <div class="bio">
+          <p class="kicker">Computational materials researcher</p>
+          <h1 id="name">Woojin Jung</h1>
+          <p class="affiliation">M.S. student in Nuclear Engineering at Kyung Hee University</p>
+          <p class="intro-text">I use phase-field modeling and density functional theory to study how nuclear fuels evolve, how grains grow and where helium gets trapped in nickel alloys.</p>
+          <div class="contacts">
+            <a href="mailto:i0323000@khu.ac.kr"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg> i0323000@khu.ac.kr</a>
+            <a href="tel:+821073306205"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3h4l2 5-3 2c1.4 3 4 5.6 7 7l2-3 5 2v4c0 1-1 1.5-2 1.5C10.7 20.5 3.5 13.3 2.5 5 2.4 4 3 3 4 3Z"/></svg> +82-10-7330-6205</a>
+            <a href="https://www.linkedin.com/in/woojin-jung-32b7953b6/" target="_blank" rel="me noopener noreferrer"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7.5 10.5V17m0-10v.2m4 9.8v-6.5m0 3a2.8 2.8 0 0 1 5.6 0V17"/></svg> LinkedIn</a>
+          </div>
+          <div class="profile-actions">
+            <a class="action" href="resume.pdf?v=20261213-4" download="Woojin_Jung_CV.pdf"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg> Download CV</a>
+            <a class="inline-link" href="publications/">View publications <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+          </div>
         </div>
-        <ul>
-          <li>International Atomic Energy Agency (IAEA), Nuclear Power Technology Development Section (NPTDS), Fast Reactor (FR) Team.</li>
-        </ul>
-      </article>
-    </section>
-
-    <section id="research" class="section">
-      <div class="section-title">
-        <p>Research Experience</p>
-        <h2>Selected projects</h2>
-      </div>
-
-      <h3 class="subsection-title">Ongoing research</h3>
-      <article class="card timeline-item" id="research-grain-contacts">
-        <div class="timeline-header">
-          <h4>Instantaneous coarsening rates from grain contacts during initially bimodal grain growth</h4>
-          <span class="status-badge status-ongoing">Ongoing</span>
-        </div>
-        <ul>
-          <li>Using <strong>3D phase-field simulations</strong> to compare random and clustered arrangements of large grains while keeping the initial grain size distributions closely matched.</li>
-          <li>Testing whether a <strong>dimensionless indicator <i>B</i></strong> can estimate the instantaneous coarsening rate from a single 3D snapshot. It weights the squared difference between neighboring grains’ inverse radii by their shared boundary area.</li>
-        </ul>
-        <p class="project-note"><strong>Manuscript under review.</strong></p>
-      </article>
-
-      <article class="card timeline-item" id="research-he-trapping">
-        <div class="timeline-header">
-          <h4>Ni/γ″-Ni<sub>3</sub>Nb — Helium Trapping</h4>
-          <span class="status-badge status-ongoing">Ongoing</span>
-        </div>
-        <ul>
-          <li>Using <strong>density functional theory (DFT)</strong> with <strong>Quantum ESPRESSO</strong> to assess helium trapping in γ″-Ni<sub>3</sub>Nb precipitates and γ-Ni/γ″ interfaces.</li>
-          <li>Comparing interstitial He, vacancies, and He–vacancy complexes in bulk γ-Ni, bulk γ″-Ni<sub>3</sub>Nb, and interface environments to evaluate site-dependent defect and trapping energetics.</li>
-        </ul>
-        <p class="project-note"><strong>Manuscript under review.</strong></p>
-        <a class="text-link" href="presentations/#mmm12-2026">MMM12 poster →</a>
-      </article>
-
-      <h3 class="subsection-title">Completed research</h3>
-      <article class="card timeline-item" id="research-umo">
-        <div class="timeline-header">
-          <h4>U–7Mo Research Reactor Fuel — Grain Growth with Zener Pinning</h4>
-          <span class="status-badge status-accepted">Accepted</span>
-        </div>
-        <ul>
-          <li>Investigated grain growth and second-phase-particle pinning in U–7Mo fuel using <strong>two- and three-dimensional phase-field modeling</strong>.</li>
-          <li>Evaluated the effects of the <strong>initial bimodal grain size distribution</strong> and particle <strong>size</strong> and <strong>volume fraction</strong> on grain-growth kinetics and stagnation.</li>
-        </ul>
-        <p class="project-note">Accepted for publication in <a href="https://doi.org/10.1016/j.nme.2026.102277" target="_blank" rel="noopener noreferrer"><em>Nuclear Materials and Energy</em></a>.</p>
-        <a class="text-link" href="#publication-umo">View manuscript details →</a>
-        <a class="text-link" href="presentations/#mines-2025">MiNES talk →</a>
-      </article>
-
-      <article class="card timeline-item" id="research-uzr">
-        <div class="timeline-header">
-          <h4>U–10Zr Metallic Nuclear Fuel — Constituent Redistribution</h4>
-          <span class="status-badge status-completed">Completed · 2025</span>
-        </div>
-        <ul>
-          <li>Developed a <strong>MOOSE</strong>-based phase-field model to simulate U–Zr constituent redistribution incorporating porosity and sodium infiltration.</li>
-          <li>Aligned simulations with experimental trends and authored a peer-reviewed article.</li>
-          <li>Conducted in collaboration with <strong>KAERI</strong> (Korea Atomic Energy Research Institute).</li>
-        </ul>
-        <a class="text-link" href="presentations/#tms-2025">TMS poster →</a>
-        <a class="text-link" href="presentations/#kim-fall-2024">KIM Fall 2024 talk →</a>
-      </article>
-    </section>
-
-    <section id="education" class="section">
-      <div class="section-title">
-        <p>Education</p>
-        <h2>Academic background</h2>
-      </div>
-      <div class="grid two-col">
-        <article class="card">
-          <p class="meta">2025 – Present</p>
-          <h3>M.S. in Nuclear Engineering</h3>
-          <p>Kyung Hee University</p>
-        </article>
-        <article class="card">
-          <p class="meta">2019 – 2025</p>
-          <h3>B.S. in Nuclear Engineering</h3>
-          <p>Kyung Hee University</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="awards" class="section">
-      <div class="section-title">
-        <p>Awards &amp; Scholarships</p>
-        <h2>Recognition</h2>
-      </div>
-      <div class="card">
-        <ul>
-          <li id="award-sk-innovation">
-            <strong>Excellence Award (team)</strong> — Energy Industry–Academia Collaboration Project Competition
-            <br><small>Presented by the Director of the SK Innovation Institute of Environmental Science &amp; Technology
-            on <time datetime="2025-12-15">December 15, 2025</time>.</small>
-          </li>
-          <li><strong>Presidential Science Scholarship recipient</strong> — Republic of Korea, 2025</li>
-          <li><strong>NRF M.S. Fellowship</strong> — National Research Foundation of Korea (NRF), 2025</li>
-          <li><strong>MOTIE Minister’s Award</strong> — National High-Level Radioactive Waste Competition, 2023</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="conferences" class="section">
-      <div class="section-title conference-heading">
-        <div>
-          <p>Conferences &amp; workshops</p>
-          <h2>Presentations and participation</h2>
-        </div>
-        <a class="button primary" href="presentations/">Talks &amp; posters <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
-      </div>
-      <div class="card events">
-        <div class="year-group">
-          <h3>2026</h3>
-          <ul>
-            <li>
-              <div>
-                <strong>12th International Conference on Multiscale Materials Modeling (MMM12)</strong>
-                <small>Poster · Jeju, South Korea</small>
-              </div>
-              <a href="presentations/#mmm12-2026" aria-label="MMM12 poster">Poster <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
-            </li>
-          </ul>
-        </div>
-        <div class="year-group">
-          <h3>2025</h3>
-          <ul>
-            <li>
-              <div>
-                <strong>Materials in Nuclear Energy Systems (MiNES 2025)</strong>
-                <small>Oral presentation · Hilton Cleveland Downtown, Cleveland, Ohio, USA</small>
-              </div>
-              <a href="presentations/#mines-2025" aria-label="MiNES 2025 slides">Slides <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
-            </li>
-            <li>
-              <div>
-                <strong>Korean Institute of Metals and Materials (KIM Fall 2025)</strong>
-                <small>Oral presentation · Kimdaejung Convention Center, Gwangju, South Korea</small>
-              </div>
-              <a href="presentations/#kim-fall-2025" aria-label="KIM Fall 2025 slides">Slides <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
-            </li>
-            <li>
-              <div>
-                <strong>TMS 2025 Annual Meeting &amp; Exhibition</strong>
-                <small>Poster · MGM Grand Las Vegas Hotel &amp; Casino, Las Vegas, Nevada, USA</small>
-              </div>
-              <a href="presentations/#tms-2025" aria-label="TMS 2025 poster">Poster <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
-            </li>
-            <li><div><strong>2025 MOOSE International Workshop</strong><small>Participant · INL Meeting Center, Idaho Falls, Idaho, USA</small></div></li>
-          </ul>
-        </div>
-        <div class="year-group">
-          <h3>2024</h3>
-          <ul>
-            <li>
-              <div>
-                <strong>Korean Institute of Metals and Materials (KIM Fall 2024)</strong>
-                <small>Oral presentation · Alpensia Convention Center, Pyeongchang, South Korea</small>
-              </div>
-              <a href="presentations/#kim-fall-2024" aria-label="KIM Fall 2024 slides">Slides <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
-            </li>
-            <li>
-              <div>
-                <strong>5th International Symposium on Phase-Field Modeling in Materials Science (PF24)</strong>
-                <small>Poster · Hangzhou, China</small>
-              </div>
-              <a href="presentations/#pf24-2024" aria-label="PF24 poster">Poster <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
-            </li>
-          </ul>
+        <div class="portrait">
+          <img src="images/profile.jpg" width="2400" height="3000" alt="Portrait of Woojin Jung" fetchpriority="high">
         </div>
       </div>
     </section>
-
-    <section id="publications" class="section">
-      <div class="section-title">
-        <p>Research output</p>
-        <h2>Publications &amp; manuscripts</h2>
+    <section class="wrap now" aria-labelledby="current">
+      <div class="now-top">
+        <h2 id="current">Current research</h2>
+        <a class="inline-link" href="research/">All projects <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
       </div>
-
-      <h3 class="subsection-title" id="publication-under-review">Under review</h3>
-      <div class="card publication">
-        <ul>
-          <li><a href="#research-grain-contacts">Grain contacts and instantaneous coarsening rates in bimodal microstructures</a></li>
-          <li><a href="#research-he-trapping">Helium trapping in γ″-Ni<sub>3</sub>Nb and at γ-Ni/γ″ interfaces</a></li>
-        </ul>
-      </div>
-
-      <h3 class="subsection-title">Accepted</h3>
-      <article class="card publication" id="publication-umo">
-        <div class="publication-meta">
-          <p class="meta">Nuclear Materials and Energy</p>
-          <span class="status-badge status-accepted">Accepted</span>
-        </div>
-        <h4>
-          Three-dimensional phase-field study of grain growth in U–7Mo nuclear fuel:
-          Effects of initial bimodal grain size distribution and second-phase particles
-        </h4>
-        <p>Woojin Jung, Bohyun Yoon, Kunok Chang</p>
-        <a class="text-link" href="https://doi.org/10.1016/j.nme.2026.102277" target="_blank" rel="noopener noreferrer">
-          DOI: 10.1016/j.nme.2026.102277
+      <div class="current-links">
+        <a href="research/#research-grain-contacts">
+          <span><small>Phase-field modeling</small>Grain growth in bimodal microstructures</span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
         </a>
-      </article>
-
-      <h3 class="subsection-title">Published</h3>
-      <article class="card publication" id="publication-uzr">
-        <div class="publication-meta">
-          <p class="meta">Annals of Nuclear Energy · 224 (2025) 111679</p>
-          <span class="status-badge status-completed">Published</span>
-        </div>
-        <h4>
-          Investigating constituent redistribution in U–Zr metallic fuels:
-          A phase-field approach incorporating porosity and sodium infiltration
-        </h4>
-        <p>Woojin Jung, Ju-Seong Kim, Kunok Chang</p>
-        <a class="text-link" href="https://doi.org/10.1016/j.anucene.2025.111679" target="_blank" rel="noopener noreferrer">
-          DOI: 10.1016/j.anucene.2025.111679
+        <a href="research/#research-he-trapping">
+          <span><small>Density functional theory</small>Helium trapping in nickel alloys</span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>
         </a>
-      </article>
-    </section>
-
-    <section id="skills" class="section">
-      <div class="section-title">
-        <p>Skills</p>
-        <h2>Research tools</h2>
       </div>
-      <div class="grid two-col">
-        <article class="card">
-          <h3>Programming</h3>
-          <p>Fortran 90, Python</p>
-        </article>
-        <article class="card">
-          <h3>Phase-field Modeling</h3>
-          <p>MOOSE framework</p>
-        </article>
-        <article class="card">
-          <h3>First-principles Calculations</h3>
-          <p><strong>DFT (Quantum ESPRESSO)</strong></p>
-        </article>
-        <article class="card">
-          <h3>Focus Areas</h3>
-          <p>Nuclear fuel microstructures, diffusion-driven phenomena, defect energetics, helium trapping</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="beyond-research" class="section" aria-labelledby="beyond-title">
-      <div class="section-title beyond-heading">
-        <div>
-          <p>Writing &amp; music</p>
-          <h2 id="beyond-title">Beyond Research</h2>
-        </div>
-        <div class="language-switch" role="group" aria-label="Language for Beyond Research" hidden>
-          <button type="button" lang="en" aria-pressed="true">English</button>
-          <button type="button" lang="ko" aria-pressed="false">한국어</button>
-        </div>
-      </div>
-
-      <article class="card fiction">
-        <figure>
-          <img src="images/purple-dream-exhibition.jpg" width="810" height="1440" loading="lazy"
-               alt="Copies of Purple Dream beside a listening station and two moonlit tree illustrations at the Make it Club exhibition">
-          <figcaption>Make it Club &nbsp;·&nbsp; 2024</figcaption>
-        </figure>
-        <div class="fiction-text">
-          <h3><span lang="en">Short fiction</span><span lang="ko" hidden>단편소설</span></h3>
-          <p class="beyond-intro" lang="en">I write short stories in Korean. In 2024, I put together <cite lang="ko">자줏빛 꿈</cite> (<i>Purple Dream</i>), a collection I printed for a Make it Club exhibition.</p>
-          <p class="beyond-intro" lang="ko" hidden>한국어로 단편소설을 씁니다. 2024년에는 Make it Club에서 그동안 쓴 소설을 모아 단편집 《자줏빛 꿈》을 직접 만들어 전시했습니다.</p>
-          <h4><span lang="en">Recent stories</span><span lang="ko" hidden>최근 쓴 소설</span></h4>
-          <dl class="stories">
-            <dt lang="ko">희망의 빛</dt>
-            <dd lang="en">Iseo hides under the floorboards when the inspectors come. Why does Naru, such a good digger, stay in the cage?</dd>
-            <dd lang="ko" hidden>심사관이 오면 이서는 마루 밑에 숨는다. 땅굴을 잘 파는 나루는 왜 우리를 벗어나지 않을까?</dd>
-            <dt lang="ko">최초로 돌아올</dt>
-            <dd lang="en">Every two weeks, Patrick crosses a white line in the wasteland. He brings supplies and leaves with four eggs.</dd>
-            <dd lang="ko" hidden>격주로 패트릭은 황무지에 그어진 흰 선을 넘어온다. 보급품을 내려놓고 알 네 개를 받아 간다.</dd>
-            <dt lang="ko">XYZ 사진 한 잔</dt>
-            <dd lang="en">At a motel called Tomorrow, Yu opens a dating app looking for a stranger and finds a face from seven years ago.</dd>
-            <dd lang="ko" hidden>투모로우라는 모텔에서 유는 낯선 사람을 만나려 앱을 켰다가 칠 년 전의 얼굴과 마주친다.</dd>
-            <dt lang="ko">부패하지 않기 위해 용암 차를</dt>
-            <dd lang="en">Jeong sits with her back to the door of an Itaewon bar. Even over the music, she knows the voice ordering a Manhattan.</dd>
-            <dd lang="ko" hidden>이태원의 한 바에서 문을 등지고 앉은 정은 시끄러운 음악 사이로 맨해튼을 주문하는 목소리를 알아듣는다.</dd>
-          </dl>
-        </div>
-      </article>
-
-      <article class="card music">
-        <div class="music-heading">
-          <h3><span lang="en">Live performances</span><span lang="ko" hidden>밴드 공연</span></h3>
-          <span class="youtube-mark"><svg width="21" height="16" viewBox="0 0 24 18" aria-hidden="true"><rect width="24" height="16" y="1" rx="5" fill="#c12027"/><path d="M10 5.3 16 9l-6 3.7z" fill="white"/></svg>YouTube</span>
-        </div>
-        <p class="beyond-intro" lang="en">I joined <strong>TALMOOD</strong> (<span lang="ko">탈무드</span>), Kyung Hee University’s central band club, as a vocalist in its 39th cohort.</p>
-        <p class="beyond-intro" lang="ko" hidden>경희대학교 중앙밴드동아리 <strong>탈무드</strong> 39기 보컬로 활동했습니다.</p>
-        <ul class="recordings" aria-label="TALMOOD on YouTube">
-          <li>
-            <a href="https://www.youtube.com/watch?v=2djWySXPFjk" target="_blank" rel="noopener noreferrer">
-              <span class="video-preview" aria-hidden="true">
-                <img src="https://i.ytimg.com/vi/2djWySXPFjk/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" referrerpolicy="no-referrer">
-              </span>
-              <span class="video-label"><span>Mother</span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
-              </span>
-              <span class="artist">Danzig</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.youtube.com/watch?v=Mc6kQqtxJG0" target="_blank" rel="noopener noreferrer">
-              <span class="video-preview" aria-hidden="true">
-                <img src="https://i.ytimg.com/vi/Mc6kQqtxJG0/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" referrerpolicy="no-referrer">
-              </span>
-              <span class="video-label"><span>Angels Don’t Kill</span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
-              </span>
-              <span class="artist">Children of Bodom</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.youtube.com/watch?v=m9BxK02UUeI" target="_blank" rel="noopener noreferrer">
-              <span class="video-preview" aria-hidden="true">
-                <img src="https://i.ytimg.com/vi/m9BxK02UUeI/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" referrerpolicy="no-referrer">
-              </span>
-              <span class="video-label"><span>Born to Raise Hell</span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
-              </span>
-              <span class="artist">Motörhead</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.youtube.com/watch?v=h6dfNOAAr68" target="_blank" rel="noopener noreferrer">
-              <span class="video-preview" aria-hidden="true">
-                <img src="https://i.ytimg.com/vi/h6dfNOAAr68/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" referrerpolicy="no-referrer">
-              </span>
-              <span class="video-label"><span lang="ko">스카이워커</span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
-              </span>
-              <span class="artist" lang="ko">눈뜨고 코베인</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.youtube.com/watch?v=xcncV6ZH_bI" target="_blank" rel="noopener noreferrer">
-              <span class="video-preview" aria-hidden="true">
-                <img src="https://i.ytimg.com/vi/xcncV6ZH_bI/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" referrerpolicy="no-referrer">
-              </span>
-              <span class="video-label"><span>5 Minutes Alone</span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
-              </span>
-              <span class="artist">Pantera</span>
-            </a>
-          </li>
-        </ul>
-      </article>
     </section>
   </main>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <p>© 2026 Woojin Jung</p>
-      <p>Last updated: December 13, 2026</p>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>© 2026 Woojin Jung <span>Updated <time datetime="2026-12-13">December 13, 2026</time></span></div>
+      <div class="footer-links"><a href="mailto:i0323000@khu.ac.kr">Email</a><a href="https://www.linkedin.com/in/woojin-jung-32b7953b6/" target="_blank" rel="me noopener noreferrer">LinkedIn <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
     </div>
   </footer>
 </body>

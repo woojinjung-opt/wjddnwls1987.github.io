@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research | Woojin Jung</title>
+  <meta name="description" content="Phase-field and first-principles research on grain contacts, helium trapping and the microstructure of U–7Mo and U–Zr fuels.">
+  <link rel="icon" href="../images/grains.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css?v=20261213-5">
+  <script src="../navigation.js" defer></script>
+</head>
+<body id="top" class="page-research">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="../" aria-label="Woojin Jung home">
+        <img src="../images/grains.svg" alt="" width="34" height="36">
+        Woojin Jung
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg> Menu</button>
+      <nav id="main-nav" aria-label="Main">
+        <a href="../">Home</a>
+        <a href="../research/" aria-current="page">Research</a>
+        <a href="../publications/">Publications</a>
+        <a href="../presentations/">Presentations</a>
+        <a href="../cv/">CV</a>
+        <a href="../beyond/">Beyond Research</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div id="research" class="wrap inner research">
+      <div class="page-heading research-intro">
+        <div>
+          <h1>Research</h1>
+          <p> I study how <a href="#research-grain-contacts"><strong>contacts between neighboring grains</strong></a> affect the rate of coarsening in polycrystals. I also investigate helium trapping in <strong>γ″-Ni<sub>3</sub>Nb</strong> precipitates and at <strong>γ-Ni/γ″ interfaces</strong>. My earlier work examined constituent redistribution in U–Zr metallic fuels and the effects of second-phase particles on grain growth in U–7Mo fuels. I use <strong>phase-field modeling</strong> with the <strong>MOOSE framework</strong> and <strong>DFT</strong> with <strong>Quantum ESPRESSO</strong>, supported by research-oriented programming in <strong>Fortran 90</strong> and <strong>Python</strong>. </p>
+        </div>
+        <a class="grain" href="../presentations/#mines-2025">
+          <img src="../presentations/previews/grain.jpeg" alt="Simulated U–7Mo microstructure" width="694" height="694">
+          <span>U–7Mo · MiNES 2025 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span>
+        </a>
+      </div>
+      <h2 class="group-title">Ongoing research</h2>
+          <article class="card timeline-item" id="research-grain-contacts">
+            <div class="timeline-header">
+              <h3>Instantaneous coarsening rates from grain contacts during initially bimodal grain growth</h3>
+              <span class="status-badge status-ongoing">Ongoing</span>
+            </div>
+            <ul>
+              <li>Using <strong>3D phase-field simulations</strong> to compare random and clustered arrangements of large grains while keeping the initial grain size distributions closely matched.</li>
+              <li>Testing whether a <strong>dimensionless indicator <i>B</i></strong> can estimate the instantaneous coarsening rate from a single 3D snapshot. It weights the squared difference between neighboring grains’ inverse radii by their shared boundary area.</li>
+            </ul>
+            <p class="project-note"><a href="../publications/#publication-under-review">Manuscript under review</a></p>
+          </article>
+
+          <article class="card timeline-item" id="research-he-trapping">
+            <div class="timeline-header">
+              <h3>Helium trapping in γ-Ni/γ″-Ni<sub>3</sub>Nb</h3>
+              <span class="status-badge status-ongoing">Ongoing</span>
+            </div>
+            <ul>
+              <li>Using <strong>density functional theory (DFT)</strong> with <strong>Quantum ESPRESSO</strong> to assess helium trapping in γ″-Ni<sub>3</sub>Nb precipitates and γ-Ni/γ″ interfaces.</li>
+              <li>Comparing interstitial He, vacancies, and He–vacancy complexes in bulk γ-Ni, bulk γ″-Ni<sub>3</sub>Nb, and interface environments to evaluate site-dependent defect and trapping energetics.</li>
+            </ul>
+            <p class="project-note"><a href="../publications/#publication-under-review">Manuscript under review</a></p>
+            <a class="text-link" href="../presentations/#mmm12-2026">MMM12 poster →</a>
+          </article>
+
+          <h2 class="group-title">Completed research</h2>
+          <article class="card timeline-item" id="research-umo">
+            <div class="timeline-header">
+              <h3>U–7Mo Research Reactor Fuel — Grain Growth with Zener Pinning</h3>
+              <span class="status-badge status-accepted">Accepted</span>
+            </div>
+            <ul>
+              <li>Investigated grain growth and second-phase-particle pinning in U–7Mo fuel using <strong>two- and three-dimensional phase-field modeling</strong>.</li>
+              <li>Evaluated the effects of the <strong>initial bimodal grain size distribution</strong> and particle <strong>size</strong> and <strong>volume fraction</strong> on grain-growth kinetics and stagnation.</li>
+            </ul>
+            <p class="project-note">Accepted for publication in <a href="https://doi.org/10.1016/j.nme.2026.102277" target="_blank" rel="noopener noreferrer"><em>Nuclear Materials and Energy</em></a>.</p>
+            <a class="text-link" href="../publications/#publication-umo">Manuscript details →</a>
+            <a class="text-link" href="../presentations/#mines-2025">MiNES talk →</a>
+          </article>
+
+          <article class="card timeline-item" id="research-uzr">
+            <div class="timeline-header">
+              <h3>U–10Zr Metallic Nuclear Fuel — Constituent Redistribution</h3>
+              <span class="status-badge status-completed">Completed · 2025</span>
+            </div>
+            <ul>
+              <li>Developed a <strong>MOOSE</strong>-based phase-field model to simulate U–Zr constituent redistribution incorporating porosity and sodium infiltration.</li>
+              <li>Aligned simulations with experimental trends and authored a peer-reviewed article.</li>
+              <li>Conducted in collaboration with <strong>KAERI</strong> (Korea Atomic Energy Research Institute).</li>
+            </ul>
+            <a class="text-link" href="../publications/#publication-uzr">Article details →</a>
+            <a class="text-link" href="../presentations/#tms-2025">TMS poster →</a>
+            <a class="text-link" href="../presentations/#kim-fall-2024">KIM Fall 2024 talk →</a>
+          </article>
+
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>© 2026 Woojin Jung <span>Updated <time datetime="2026-12-13">December 13, 2026</time></span></div>
+      <div class="footer-links"><a href="mailto:i0323000@khu.ac.kr">Email</a><a href="https://www.linkedin.com/in/woojin-jung-32b7953b6/" target="_blank" rel="me noopener noreferrer">LinkedIn <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="#top">Back to top <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a></div>
+    </div>
+  </footer>
+</body>
+</html>
