@@ -21,14 +21,14 @@ It does not require Node.js, npm, a build step, or a database.
 - `resume.pdf` — updated CV used by the **Download CV** button
 - `resume.docx` — editable source of the updated CV
 
-## Content updates · 2026-12-12
+## Content updates · 2026-12-13
 
 - The U–7Mo grain growth and Zener pinning paper is marked **Accepted** in both Research and Publications.
-  *Nuclear Materials and Energy* accepted the manuscript for publication.
+  *Nuclear Materials and Energy* · [DOI 10.1016/j.nme.2026.102277](https://doi.org/10.1016/j.nme.2026.102277)
 - Ongoing research on He trapping in γ″-Ni3Nb and γ-Ni/γ″ interfaces is included.
 - **DFT (Quantum ESPRESSO)** is included in the research summary and skills.
 - The original education, awards, conference records, contact details and photo are retained.
-- The DOI link belongs to the U–Zr article in *Annals of Nuclear Energy*.
+- U–Zr constituent redistribution, *Annals of Nuclear Energy* · [DOI 10.1016/j.anucene.2025.111679](https://doi.org/10.1016/j.anucene.2025.111679)
 
 ## 기존 홈페이지에 반영
 
