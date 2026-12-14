@@ -1,0 +1,104 @@
+/* The toolbar shares the grain-growth viewer's button and link styles. */
+.study-gallery .sequence-bar { flex-wrap: nowrap }
+.study-gallery .original { flex: none }
+.study-panel {
+  margin: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(17.5rem, 1fr);
+  align-items: center;
+  scroll-margin-top: calc(var(--scroll) + 4rem);
+}
+.study-image {
+  cursor: zoom-in;
+  padding: 1.35rem;
+  display: block;
+  min-width: 0;
+  border-radius: .75rem;
+}
+.study-panel .study-image > img {
+  object-fit: contain;
+  height: clamp(22rem, 38vw, 29rem);
+}
+.study-panel figcaption {
+  padding: .6rem clamp(1.25rem, 2.4vw, 2rem);
+  border: 0;
+  border-left: 1px solid var(--line);
+  color: var(--text);
+  line-height: 1.65;
+}
+.study-panel figcaption strong {
+  display: block;
+  font-weight: 700;
+  font-size: clamp(1.1rem, 1.7vw, 1.33rem);
+  letter-spacing: -.025em;
+  line-height: 1.33;
+  text-wrap: balance;
+}
+.study-panel p { margin: .8rem 0 }
+.study-panel .figure-source {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  font-weight: 600;
+  font-size: .83rem;
+  line-height: 1.5;
+  min-height: 2.5rem;
+}
+.stacked-plots { display: none }
+.gallery-uzr .study-panel { display: block }
+.gallery-uzr .study-image > img { height: clamp(18rem, 32vw, 25.5rem) }
+.gallery-uzr figcaption {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  column-gap: 2rem;
+  border-top: 1px solid var(--line);
+  border-left: 0;
+  padding: 1.25rem 1.75rem;
+}
+.gallery-uzr figcaption p { margin: .4rem 0 0 }
+.gallery-uzr .figure-source { grid-area: 1 / 2 / 3 / 3; align-self: center }
+@media (max-width: 52rem) {
+  .study-panel, .gallery-uzr figcaption { display: block }
+  .study-gallery .study-image { padding: 1rem }
+  .study-gallery .study-image > img { height: clamp(17rem, 68vw, 26rem) }
+  .study-gallery figcaption { border: 0; border-top: 1px solid var(--line); padding: 1.15rem 1.35rem .8rem }
+  .study-gallery figcaption p { margin: .55rem 0 .25rem }
+  .gallery-uzr .study-image > img { height: clamp(13rem, 53vw, 22rem) }
+  .study-gallery .sequence-bar { gap: .5rem }
+  .study-gallery .sequence-switch button { padding-inline: .5rem }
+}
+@media (max-width: 40rem) {
+  .study-gallery .original { align-self: center; width: 2.25rem; justify-content: center }
+  .study-gallery .original span { display: none }
+  .study-gallery .sequence-switch { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); flex: 1 }
+  .gallery-he .sequence-switch { grid-template-columns: repeat(2,minmax(0,1fr)) }
+  .study-gallery .sequence-switch button { padding: .25rem; line-height: 1.25; min-height: 2.75rem }
+  .study-gallery .study-image { padding: .85rem .6rem }
+  .study-gallery .study-image > img { height: auto; max-height: 24rem }
+  .study-gallery figcaption { padding: 1rem 1rem .75rem }
+  .study-panel { scroll-margin-top: calc(var(--scroll) + 6.8rem) }
+  /* Stack paired graphs from the same PDF figure with axes and keys intact. */
+  .twin-plots > img { display: none }
+  .stacked-plots { display: grid; gap: .7rem; justify-items: center }
+  .study-panel .stacked-plots img {
+    width: min(100%, 24rem);
+    height: auto;
+    aspect-ratio: 1168 / 870;
+    object-fit: cover;
+    object-position: left;
+  }
+  .study-panel .stacked-plots img + img { object-position: right }
+}
+@media (max-width: 26rem) {
+  .study-gallery .sequence-bar { padding: .45rem; gap: .25rem }
+  .study-gallery .sequence-switch { gap: .15rem }
+  .study-gallery .sequence-switch button { font-size: .74rem; padding-inline: .1rem }
+  .study-gallery .original { width: 2rem }
+  .study-gallery figcaption strong { font-size: 1.02rem }
+}
+@media print {
+  .study-gallery .study-panel, .study-gallery .study-panel[hidden] { display: block !important; break-inside: avoid }
+  .study-gallery .study-image > img { display: block; height: auto; max-height: 15rem }
+  .study-panel figcaption { padding: .5rem; border: 0 }
+  .stacked-plots { display: none }
+}
