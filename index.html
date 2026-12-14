@@ -11,9 +11,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css?v=20261213-5">
-  <link rel="stylesheet" href="grain-growth.css?v=20261214">
+  <link rel="stylesheet" href="grain-growth.css?v=20261214-2">
   <script src="navigation.js" defer></script>
-  <script src="grain-growth.js?v=20261214" defer></script>
+  <script src="grain-growth.js?v=20261214-2" defer></script>
 </head>
 <body id="top" class="page-home">
   <a class="skip" href="#main">Skip to content</a>
@@ -59,42 +59,36 @@
         </div>
         <figure class="growth" aria-labelledby="growth-title">
           <figcaption>
-            <h2 id="growth-title">Grain growth</h2>
+            <h2 id="growth-title">3D phase-field simulation</h2>
             <a href="research/#grain-growth">Full sequence <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
           </figcaption>
-          <div class="growth-key">
-            <span>Fine origin</span><span>Coarse origin</span>
-          </div>
-          <div class="growth-pair" aria-live="off" aria-atomic="true">
-            <span class="sr" data-time>Simulation time 0 T.</span>
-            <div>
-              <svg class="specimen" viewBox="273 208 416 416" role="img" aria-label="Random distribution of initially coarse grains">
-                <image href="images/grain-growth-sequence.webp" width="2048" height="1152"/>
-              </svg>
-              <strong>Random <span>(BR)</span></strong>
-              <span class="id-count"><b>13,120</b> grain IDs</span>
-            </div>
-            <div>
-              <svg class="specimen" viewBox="273 664 416 416" role="img" aria-label="Clustered distribution of initially coarse grains">
-                <image href="images/grain-growth-sequence.webp" width="2048" height="1152"/>
-              </svg>
-              <strong>Clustered <span>(BC)</span></strong>
-              <span class="id-count"><b>13,120</b> grain IDs</span>
-            </div>
-          </div>
+          <video class="growth-film" controls muted playsinline preload="none" width="1280" height="720" aria-describedby="growth-summary"
+                 poster="images/grain-growth-initial.png" aria-label="Grain growth from 0 to 600 T in random and clustered arrangements">
+            <source src="images/grain-growth.mp4" type="video/mp4">
+            <source src="images/grain-growth.webm" type="video/webm">
+            <a href="images/grain-growth.mp4">Watch the grain growth simulation</a>
+          </video>
+          <p class="sr" id="growth-summary">The colors track grains that were initially fine (teal) or coarse (orange). The two simulations each start with 13,120 grain IDs. At 600 T the random arrangement has 218 and the clustered arrangement has 895.</p>
+          <a class="film-fallback" href="research/#grain-growth" hidden>
+            <img src="images/grain-growth-sequence.webp" width="2048" height="1152" alt="Compare random and clustered grain growth at four simulation times">
+          </a>
           <div class="growth-controls" hidden>
             <button class="run-sequence" type="button" aria-label="Play grain growth" title="Play grain growth">
               <svg class="play-icon" aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="currentColor"><path d="M5 2.5 17 10 5 17.5Z"/></svg>
               <svg class="pause-icon" aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path d="M4 3h4v14H4zm8 0h4v14h-4z"/></svg>
             </button>
             <div class="growth-times" role="group" aria-label="Simulation time">
-              <button type="button" data-x="273" data-br="13,120" data-bc="13,120" aria-pressed="true">0 T</button>
-              <button type="button" data-x="699" data-br="5,347" data-bc="7,634" aria-pressed="false">150 T</button>
-              <button type="button" data-x="1124" data-br="1,134" data-bc="2,952" aria-pressed="false">300 T</button>
-              <button type="button" data-x="1550" data-br="218" data-bc="895" aria-pressed="false">600 T</button>
+              <button type="button" data-frame="0" data-br="13,120" data-bc="13,120" aria-pressed="true">0 T</button>
+              <button type="button" data-frame="74" data-br="5,347" data-bc="7,634" aria-pressed="false">150 T</button>
+              <button type="button" data-frame="134" data-br="1,134" data-bc="2,952" aria-pressed="false">300 T</button>
+              <button type="button" data-frame="254" data-br="218" data-bc="895" aria-pressed="false">600 T</button>
             </div>
+            <button type="button" class="expand-film" aria-label="Enter fullscreen" title="Enter fullscreen" hidden>
+              <svg class="expand-icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+              <svg class="collapse-icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h5V4m6 0v5h5M4 15h5v5m6 0v-5h5"/></svg>
+            </button>
           </div>
-          <noscript><p>Initial state · 0 T</p></noscript>
+          <span class="sr" role="status"></span>
         </figure>
       </div>
     </section>

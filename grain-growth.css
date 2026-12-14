@@ -1,6 +1,6 @@
 /* Place the simulation next to the profile, without adding a new home section. */
 .page-home .profile-layout {
-  grid-template-columns: minmax(0,1fr) minmax(0,1.06fr);
+  grid-template-columns: minmax(0,1fr) minmax(0,1.12fr);
   gap: clamp(2rem,4vw,3.4rem);
   padding-block: clamp(2.8rem,4vw,3.6rem);
 }
@@ -24,7 +24,7 @@
   background: #fff;
   border: 1px solid #d6e1ef;
   border-radius: 1.2rem;
-  padding: clamp(1rem,2vw,1.5rem) clamp(1.15rem,2.1vw,1.65rem);
+  overflow: hidden;
   box-shadow: 0 14px 40px -16px #18386629;
 }
 .growth figcaption, .sequence-bar {
@@ -34,19 +34,26 @@
   flex-wrap: wrap;
   gap: .45rem 1rem;
 }
-.growth h2 { font-size: 1.35rem; line-height: 1.3; margin: 0; letter-spacing: -.033em }
+.growth figcaption { padding: 1rem 1.2rem }
+.growth h2 { font-size: 1.1rem; line-height: 1.3; margin: 0; letter-spacing: -.033em }
 .growth figcaption a, .sequence-bar a { display: inline-flex; align-items: center; gap: .38rem; font-size: .85rem; font-weight: 600 }
-.growth-key { display: flex; gap: 1.1rem; color: var(--muted); font-size: .78rem; margin-block: .35rem .45rem }
-.growth-key span { display: inline-flex; align-items: center; gap: .37rem }
-.growth-key span::before { content: ""; width: .62rem; height: .62rem; background: #36b2b8; border-radius: 50% }
-.growth-key span + span::before { background: #ed8b40 }
-.growth-pair { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: .85rem; text-align: center }
-.growth-pair .specimen { width: 100%; height: auto; display: block; aspect-ratio: 1; overflow: hidden }
-.growth-pair strong { display: block; font-size: .95rem; line-height: 1.35; letter-spacing: -.012em }
-.growth-pair strong span { color: var(--muted); font-weight: 500 }
-.id-count { display: block; color: var(--muted); font-size: .83rem; margin-top: .13rem; font-variant-numeric: tabular-nums }
-.id-count b { font-weight: 600; color: var(--text) }
-.growth-controls { display: flex; gap: .85rem; align-items: center; margin-top: 1.06rem; padding-top: 1.05rem; border-top: 1px solid var(--line) }
+.growth-film, .film-fallback img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16/9;
+  background: #0b1622;
+  object-fit: contain;
+  display: block;
+}
+.growth-film:not([controls]) { cursor: pointer }
+.growth-controls { display: flex; gap: .85rem; align-items: center; padding: .9rem 1.1rem }
+.growth .expand-film { flex: none; display: grid; place-items: center; width: 2.6rem; border-radius: .5rem }
+.growth .expand-film:hover { background: var(--wash); color: var(--accent) }
+.growth:not(:fullscreen) .collapse-icon, .growth:fullscreen .expand-icon { display: none }
+.growth:fullscreen { display: flex; flex-direction: column; border: 0; border-radius: 0 }
+.growth:fullscreen figcaption { display: none }
+.growth:fullscreen .growth-film { flex: 1; min-height: 0; height: 0 }
+.growth:fullscreen .growth-controls { width: min(38rem,100%); margin: 0 auto }
 .growth button, .sequence-switch button { padding: 0; border: 0; background: transparent; color: var(--text); font-size: .84rem; font-weight: 600; min-height: 2.6rem }
 .growth .run-sequence { display: grid; place-items: center; width: 2.65rem; height: 2.65rem; border-radius: 50%; background: var(--accent); color: white; flex-shrink: 0 }
 .growth .run-sequence:hover { background: #123878 }
@@ -56,7 +63,7 @@
 .growth-times button:hover { color: var(--accent) }
 .growth-times button[aria-pressed="true"] { color: var(--accent); background: white; box-shadow: 0 1px 5px #1c3f6c22; font-weight: 700 }
 
-/* The project page also exposes the two unmodified figures at their native size. */
+/* Project page with the comparative plate, initial state and video. */
 .sequence { margin: 1.6rem 0 .5rem; border: 1px solid var(--line); border-radius: 1rem; background: #fff }
 .sequence-bar { padding: .65rem 1rem; background: var(--wash); border-radius: 1rem 1rem 0 0; border-bottom: 1px solid var(--line) }
 .sequence-bar .original { min-height: 2.5rem; margin-left: auto }
@@ -83,8 +90,6 @@
   .identity img { width: 6.5rem }
   .identity h1 { font-size: clamp(2.25rem,7.8vw,3.7rem) }
   .identity .kicker { font-size: .67rem }
-  .growth { padding: 1.4rem }
-  .growth-pair .specimen { max-width: 15.2rem; margin: auto }
 }
 @media (max-width: 46rem) {
   .page-home .profile-layout { padding-block: 2rem }
@@ -102,22 +107,27 @@
   .identity .affiliation { font-size: .81rem; margin-top: .4rem }
   .bio .intro-text { margin-top: 1.1rem; font-size: .96rem }
   .bio .contacts { flex-direction: row; gap: .25rem .78rem; font-size: .81rem; margin-block: .9rem 1.05rem }
-  .growth { padding: 1rem .9rem; border-radius: .95rem }
-  .growth h2 { font-size: 1.1rem }
-  .growth figcaption { gap: .25rem }
-  .growth figcaption a, .sequence-bar .original { font-size: .76rem; gap: .2rem }
-  .growth-key { font-size: .73rem }
-  .growth-pair { gap: .33rem }
-  .growth-pair strong { font-size: .82rem }
-  .id-count { font-size: .74rem }
-  .growth-controls { gap: .45rem; margin-top: .85rem; padding-top: .8rem }
+  .growth { border-radius: .95rem }
+  .growth h2 { font-size: clamp(.85rem,3.8vw,1rem) }
+  .growth figcaption { padding: .8rem .85rem; gap: .25rem }
+  .growth figcaption a { font-size: .76rem; gap: .2rem }
+  .growth-controls { gap: .4rem; padding: .7rem .65rem }
+  .growth .expand-film { width: 2.15rem }
   .growth-times button { font-size: .74rem }
+  .sequence-bar .original { justify-content: center; width: 2rem }
+  .sequence-bar .original span { display: none }
+  .sequence-switch button { padding-inline: .45rem }
   .sequence-counts { font-size: .74rem }
   .sequence-counts th, .sequence-counts td { padding: .4rem .18rem }
 }
 @media (max-width: 23rem) {
   .sequence-switch button { font-size: .73rem; padding-inline: .32rem }
-  .growth { padding-inline: .65rem }
+  .growth figcaption { padding-inline: .65rem }
+  .growth-controls { padding-inline: .42rem; gap: .18rem }
+  .growth .run-sequence { width: 2.35rem; height: 2.35rem; min-height: 2.35rem }
+  .growth-times button { font-size: .69rem }
+  .sequence-bar { padding-inline: .28rem; gap: 0 }
+  .sequence-switch { gap: 0 }
   .growth figcaption a svg { display: none }
 }
 @media print {
