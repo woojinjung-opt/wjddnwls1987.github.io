@@ -10,7 +10,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../style.css?v=20261213-5">
+  <link rel="stylesheet" href="../grain-growth.css?v=20261214">
   <script src="../navigation.js" defer></script>
+  <script src="../grain-growth.js?v=20261214" defer></script>
 </head>
 <body id="top" class="page-research">
   <a class="skip" href="#main">Skip to content</a>
@@ -54,6 +56,36 @@
               <li>Testing whether a <strong>dimensionless indicator <i>B</i></strong> can estimate the instantaneous coarsening rate from a single 3D snapshot. It weights the squared difference between neighboring grains’ inverse radii by their shared boundary area.</li>
             </ul>
             <p class="project-note"><a href="../publications/#publication-under-review">Manuscript under review</a></p>
+            <figure id="grain-growth" class="sequence">
+              <div class="sequence-bar">
+                <div class="sequence-switch" role="group" aria-label="Grain growth figure" hidden>
+                  <button type="button" aria-pressed="true" data-view="sequence">Full sequence</button>
+                  <button type="button" aria-pressed="false" data-view="initial">0 T detail</button>
+                </div>
+                <a class="original" href="../images/grain-growth-sequence.webp" target="_blank" rel="noopener noreferrer">Full size <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg></a>
+              </div>
+              <a class="sequence-view" href="../images/grain-growth-sequence.webp" target="_blank" rel="noopener noreferrer">
+                <img src="../images/grain-growth-sequence.webp" width="2048" height="1152" alt="Grain growth in a 384³ phase-field simulation at q = 3 with a target coarse fraction of 25%. Random and clustered arrangements at 0, 150, 300 and 600 T. Teal shows grains of fine origin and orange shows grains of coarse origin.">
+              </a>
+              <a class="initial-view" href="../images/grain-growth-initial.png" target="_blank" rel="noopener noreferrer" hidden>
+                <img src="../images/grain-growth-initial.png" loading="lazy" width="960" height="540" alt="At 0 T, orange coarse grains are dispersed throughout the random sample and grouped together in the clustered sample. Both samples start with 13,120 grain IDs.">
+              </a>
+              <figcaption>
+                <strong>Random and clustered grain growth.</strong>
+                Both simulations start with 13,120 grain IDs. At 600 T, 218 remain in the random arrangement (BR) and 895 in the clustered arrangement (BC).
+              </figcaption>
+              <table class="sequence-counts">
+                <caption>Grain IDs by simulation time</caption>
+                <thead><tr><th scope="col">Time</th><th scope="col">Random (BR)</th><th scope="col">Clustered (BC)</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">0 T</th><td>13,120</td><td>13,120</td></tr>
+                  <tr><th scope="row">150 T</th><td>5,347</td><td>7,634</td></tr>
+                  <tr><th scope="row">300 T</th><td>1,134</td><td>2,952</td></tr>
+                  <tr><th scope="row">600 T</th><td>218</td><td>895</td></tr>
+                </tbody>
+              </table>
+              <noscript><a href="../images/grain-growth-initial.png">View the initial state at 0 T</a></noscript>
+            </figure>
           </article>
 
           <article class="card timeline-item" id="research-he-trapping">
@@ -103,7 +135,7 @@
   </main>
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <div>© 2026 Woojin Jung <span>Updated <time datetime="2026-12-13">December 13, 2026</time></span></div>
+      <div>© 2026 Woojin Jung <span>Updated <time datetime="2026-12-14">December 14, 2026</time></span></div>
       <div class="footer-links"><a href="mailto:i0323000@khu.ac.kr">Email</a><a href="https://www.linkedin.com/in/woojin-jung-32b7953b6/" target="_blank" rel="me noopener noreferrer">LinkedIn <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="#top">Back to top <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a></div>
     </div>
   </footer>

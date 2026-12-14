@@ -1,0 +1,126 @@
+/* Place the simulation next to the profile, without adding a new home section. */
+.page-home .profile-layout {
+  grid-template-columns: minmax(0,1fr) minmax(0,1.06fr);
+  gap: clamp(2rem,4vw,3.4rem);
+  padding-block: clamp(2.8rem,4vw,3.6rem);
+}
+.identity { display: flex; align-items: center; gap: clamp(1rem,1.7vw,1.4rem) }
+.identity img {
+  flex: none;
+  display: block;
+  width: clamp(5.8rem,9vw,7.2rem);
+  height: auto;
+  border-radius: .85rem;
+  box-shadow: 0 4px 18px #182f5510, 0 0 0 1px #18355716;
+}
+.identity .kicker { font-size: clamp(.6rem,.83vw,.69rem); margin-bottom: .37rem; letter-spacing: .095em }
+.identity h1 { font-size: clamp(2.82rem,4.6vw,3.75rem); letter-spacing: -.055em }
+.identity .affiliation { font-size: clamp(.93rem,1.27vw,1.02rem); margin-top: .55rem; line-height: 1.42 }
+.bio .intro-text { margin-top: 1.45rem; font-size: 1.04rem }
+.bio .contacts { margin-block: 1.2rem 1.4rem; gap: .45rem 1.1rem; font-size: .88rem }
+.bio .contacts a { gap: .3rem }
+.growth {
+  margin: 0;
+  background: #fff;
+  border: 1px solid #d6e1ef;
+  border-radius: 1.2rem;
+  padding: clamp(1rem,2vw,1.5rem) clamp(1.15rem,2.1vw,1.65rem);
+  box-shadow: 0 14px 40px -16px #18386629;
+}
+.growth figcaption, .sequence-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .45rem 1rem;
+}
+.growth h2 { font-size: 1.35rem; line-height: 1.3; margin: 0; letter-spacing: -.033em }
+.growth figcaption a, .sequence-bar a { display: inline-flex; align-items: center; gap: .38rem; font-size: .85rem; font-weight: 600 }
+.growth-key { display: flex; gap: 1.1rem; color: var(--muted); font-size: .78rem; margin-block: .35rem .45rem }
+.growth-key span { display: inline-flex; align-items: center; gap: .37rem }
+.growth-key span::before { content: ""; width: .62rem; height: .62rem; background: #36b2b8; border-radius: 50% }
+.growth-key span + span::before { background: #ed8b40 }
+.growth-pair { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: .85rem; text-align: center }
+.growth-pair .specimen { width: 100%; height: auto; display: block; aspect-ratio: 1; overflow: hidden }
+.growth-pair strong { display: block; font-size: .95rem; line-height: 1.35; letter-spacing: -.012em }
+.growth-pair strong span { color: var(--muted); font-weight: 500 }
+.id-count { display: block; color: var(--muted); font-size: .83rem; margin-top: .13rem; font-variant-numeric: tabular-nums }
+.id-count b { font-weight: 600; color: var(--text) }
+.growth-controls { display: flex; gap: .85rem; align-items: center; margin-top: 1.06rem; padding-top: 1.05rem; border-top: 1px solid var(--line) }
+.growth button, .sequence-switch button { padding: 0; border: 0; background: transparent; color: var(--text); font-size: .84rem; font-weight: 600; min-height: 2.6rem }
+.growth .run-sequence { display: grid; place-items: center; width: 2.65rem; height: 2.65rem; border-radius: 50%; background: var(--accent); color: white; flex-shrink: 0 }
+.growth .run-sequence:hover { background: #123878 }
+.run-sequence:not(.running) .pause-icon, .run-sequence.running .play-icon { display: none }
+.growth-times { flex: 1; display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); border-radius: .62rem; padding: .2rem; background: #eff4fa }
+.growth-times button { border-radius: .47rem; font-variant-numeric: tabular-nums; min-height: 2.35rem }
+.growth-times button:hover { color: var(--accent) }
+.growth-times button[aria-pressed="true"] { color: var(--accent); background: white; box-shadow: 0 1px 5px #1c3f6c22; font-weight: 700 }
+
+/* The project page also exposes the two unmodified figures at their native size. */
+.sequence { margin: 1.6rem 0 .5rem; border: 1px solid var(--line); border-radius: 1rem; background: #fff }
+.sequence-bar { padding: .65rem 1rem; background: var(--wash); border-radius: 1rem 1rem 0 0; border-bottom: 1px solid var(--line) }
+.sequence-bar .original { min-height: 2.5rem; margin-left: auto }
+.sequence-switch { display: inline-flex; align-items: center; gap: .25rem }
+.sequence-switch button { border-radius: .5rem; padding-inline: .85rem; min-height: 2.4rem; color: var(--muted) }
+.sequence-switch button[aria-pressed="true"] { color: white; background: var(--accent) }
+.sequence-switch button[aria-pressed="false"]:hover { background: #e0eafa; color: var(--ink) }
+.sequence-view, .initial-view { display: block; cursor: zoom-in }
+.initial-view { background: #0c1522 }
+.sequence img { width: 100%; height: auto; display: block }
+.initial-view img { max-width: 960px; margin-inline: auto }
+.sequence figcaption { padding: 1.05rem 1.65rem 1.2rem; border-top: 1px solid var(--line); line-height: 1.65; color: var(--muted); font-size: .93rem; text-wrap: pretty }
+.sequence figcaption strong { color: var(--ink) }
+.sequence-counts { border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: .83rem; width: 100% }
+.sequence-counts th, .sequence-counts td { padding: .42rem .5rem; text-align: right; border-top: 1px solid var(--line) }
+.sequence-counts th { font-weight: 600 }
+.sequence-counts tr > :first-child { text-align: left }
+.sequence-counts caption { color: var(--muted); text-align: left; padding-bottom: .4rem }
+@media (min-width: 46.01rem) {
+  .sequence-counts { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; white-space: nowrap }
+}
+@media (max-width: 58rem) {
+  .page-home .profile-layout { grid-template-columns: minmax(0,1fr); max-width: 38rem; gap: 2rem }
+  .identity img { width: 6.5rem }
+  .identity h1 { font-size: clamp(2.25rem,7.8vw,3.7rem) }
+  .identity .kicker { font-size: .67rem }
+  .growth { padding: 1.4rem }
+  .growth-pair .specimen { max-width: 15.2rem; margin: auto }
+}
+@media (max-width: 46rem) {
+  .page-home .profile-layout { padding-block: 2rem }
+  .sequence-counts { width: calc(100% - 2rem); margin: 0 auto .8rem }
+  .sequence figcaption { padding: 1rem; font-size: .86rem }
+  .sequence-bar { padding: .5rem .7rem; gap: .35rem }
+  .sequence-switch button { font-size: .79rem; padding-inline: .55rem }
+}
+@media (max-width: 31rem) {
+  .page-home .profile-layout { gap: 1.5rem }
+  .identity { gap: .9rem }
+  .identity img { width: 23% }
+  .identity .kicker { font-size: .59rem; letter-spacing: .045em; text-wrap: balance }
+  .identity h1 { font-size: clamp(1.84rem,8.65vw,2.65rem) }
+  .identity .affiliation { font-size: .81rem; margin-top: .4rem }
+  .bio .intro-text { margin-top: 1.1rem; font-size: .96rem }
+  .bio .contacts { flex-direction: row; gap: .25rem .78rem; font-size: .81rem; margin-block: .9rem 1.05rem }
+  .growth { padding: 1rem .9rem; border-radius: .95rem }
+  .growth h2 { font-size: 1.1rem }
+  .growth figcaption { gap: .25rem }
+  .growth figcaption a, .sequence-bar .original { font-size: .76rem; gap: .2rem }
+  .growth-key { font-size: .73rem }
+  .growth-pair { gap: .33rem }
+  .growth-pair strong { font-size: .82rem }
+  .id-count { font-size: .74rem }
+  .growth-controls { gap: .45rem; margin-top: .85rem; padding-top: .8rem }
+  .growth-times button { font-size: .74rem }
+  .sequence-counts { font-size: .74rem }
+  .sequence-counts th, .sequence-counts td { padding: .4rem .18rem }
+}
+@media (max-width: 23rem) {
+  .sequence-switch button { font-size: .73rem; padding-inline: .32rem }
+  .growth { padding-inline: .65rem }
+  .growth figcaption a svg { display: none }
+}
+@media print {
+  .growth-controls, .sequence-bar { display: none }
+  .sequence, .growth { break-inside: avoid; box-shadow: none }
+}
